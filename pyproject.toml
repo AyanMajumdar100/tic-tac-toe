@@ -1,0 +1,8 @@
+[project]
+name = "tic-tac-toe"
+version = "1.0.0"
+description = "Tic-Tac-Toe with Tkinter GUI"
+requires-python = ">=3.14"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
