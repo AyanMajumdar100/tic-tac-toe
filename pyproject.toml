@@ -1,8 +1,9 @@
 [project]
 name = "tic-tac-toe"
-version = "1.0.0"
-description = "Tic-Tac-Toe with Tkinter GUI"
-requires-python = ">=3.14"
+version = "2.0.0"
+description = "Dark-mode Tic Tac Toe with Basic and Tricky Tiles mode (New Game Mode)"
+requires-python = ">=3.10"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+python_files = ["test_*.py"]
